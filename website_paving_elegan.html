@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toko Paving Elegan</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background: #0b3d91;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        nav a {
+            margin-left: 20px;
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 20px;
+            background: url('https://images.unsplash.com/photo-1618221195711-3ce0a7648a1a?auto=format&fit=crop&w=1350&q=80') center/cover;
+            color: white;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 48px;
+            max-width: 700px;
+        }
+        .produk-section {
+            padding: 60px 40px;
+            text-align: center;
+        }
+        .produk-section h2 {
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+        .produk-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card-content h3 {
+            margin: 0 0 10px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            background: #e6a300;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+        .btn:hover {
+            background: #444;
+        }
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ================= LANDING PAGE ================= -->
+    <header>
+        <h1>Paving Block Manado</h1>
+        <nav>
+            <a href="#produk">Produk</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- =============== WEBSITE CONTENT =============== -->
+<section class="hero">
+        <h2><span style="color:#0b3d91; font-weight:bold; font-family:'Poppins', sans-serif; text-shadow:0 0 8px rgba(11,61,145,0.6), 2px 2px 4px rgba(0,0,0,0.4);">Paving Berkualitas Tinggi dengan Desain Modern & Tahan Lama</span></h2>
+    </section>
+
+    <section class="produk-section" id="produk">
+        <h2>Pilihan Produk Kami</h2>
+        <div class="produk-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1614607242095-df245f3c3f6b?auto=format&fit=crop&w=800&q=80" />
+                <div class="card-content">
+                    <h3>Paving Bata</h3>
+                    <p>Cocok untuk halaman rumah dan area pejalan kaki.</p>
+                    <a class="btn" href="#pesan">Pesan Sekarang</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=800&q=80" />
+                <div class="card-content">
+                    <h3>Paving Hexagon</h3>
+                    <p>Desain unik untuk tampilan lebih artistik.</p>
+                    <a class="btn" href="#pesan">Pesan Sekarang</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1590579491624-c6e388c2211a?auto=format&fit=crop&w=800&q=80" />
+                <div class="card-content">
+                    <h3>Paving Segi Enam</h3>
+                    <p>Kekuatan tinggi cocok untuk area parkir.</p>
+                    <a class="btn" href="#pesan">Pesan Sekarang</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" />
+                <div class="card-content">
+                    <h3>Paving Rumput</h3>
+                    <p>Memberikan sirkulasi air lebih baik dan tampilan hijau alami.</p>
+                    <a class="btn" href="#pesan">Pesan Sekarang</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1523418576231-27c5c0706f3c?auto=format&fit=crop&w=800&q=80" />
+                <div class="card-content">
+                    <h3>Paving Ubin</h3>
+                    <p>Permukaan lebih rapi, ideal untuk taman dan carport.</p>
+                    <a class="btn" href="#pesan">Pesan Sekarang</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bahan" style="padding:60px 40px; text-align:center; background:#eef3fa;">
+        <h2>Bahan-Bahan Pembuatan Paving Block</h2>
+        <div style="max-width:800px; margin:0 auto; text-align:left; font-size:18px; line-height:1.6;">
+            <p>Paving block dibuat melalui proses pencetakan material konstruksi yang kuat dan tahan lama. Berikut bahan-bahan utama yang digunakan:</p>
+            <ul>
+                <li>🧱 <strong>Semen Portland:</strong> Berfungsi sebagai bahan pengikat utama untuk memastikan paving memiliki kekuatan tekan tinggi.</li>
+                <li>🏖️ <strong>Pasir Halus:</strong> Memberikan struktur pada adukan, memastikan hasil permukaan paving padat dan presisi.</li>
+                <li>⛰️ <strong>Abu Batu / Screening:</strong> Campuran agregat halus yang menambah kekuatan serta stabilitas paving.</li>
+                <li>💧 <strong>Air:</strong> Digunakan dalam jumlah terukur untuk reaksi kimia hidrasi semen sehingga menghasilkan beton yang kokoh.</li>
+                <li>🎨 <strong>Pewarna Pigmen (opsional):</strong> Digunakan untuk menghasilkan paving berwarna seperti merah, hitam, atau abu-abu gelap.</li>
+            </ul>
+
+            <h3 style="margin-top:40px;">Tabel Perbandingan Kualitas Paving Block</h3>
+            <table style="width:100%; border-collapse:collapse; margin-top:20px; font-size:17px;">
+                <tr style="background:#0b3d91; color:white;">
+                    <th style="padding:12px; border:1px solid #ccc;">Jenis Paving</th>
+                    <th style="padding:12px; border:1px solid #ccc;">Kekuatan Tekan</th>
+                    <th style="padding:12px; border:1px solid #ccc;">Daya Tahan</th>
+                    <th style="padding:12px; border:1px solid #ccc;">Kesesuaian Area</th>
+                </tr>
+                <tr style="background:white;">
+                    <td style="padding:12px; border:1px solid #ccc;">Paving Bata</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Sedang</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Sedang</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Halaman Rumah</td>
+                </tr>
+                <tr style="background:#f2f2f2;">
+                    <td style="padding:12px; border:1px solid #ccc;">Paving Hexagon</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Tinggi</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Tinggi</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Area Artistik / Taman</td>
+                </tr>
+                <tr style="background:white;">
+                    <td style="padding:12px; border:1px solid #ccc;">Paving Segi Enam</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Sangat Tinggi</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Sangat Tinggi</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Parkiran / Beban Berat</td>
+                </tr>
+                <tr style="background:#f2f2f2;">
+                    <td style="padding:12px; border:1px solid #ccc;">Paving Rumput</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Sedang</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Sedang</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Taman & Resapan Air</td>
+                </tr>
+                <tr style="background:white;">
+                    <td style="padding:12px; border:1px solid #ccc;">Paving Ubin</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Sedang</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Tinggi</td>
+                    <td style="padding:12px; border:1px solid #ccc;">Carport / Area Rapi</td>
+                </tr>
+            </table>
+                <li><strong>Semen Portland:</strong> Berfungsi sebagai bahan pengikat utama untuk memastikan paving memiliki kekuatan tekan tinggi.</li>
+                <li><strong>Pasir Halus:</strong> Memberikan struktur pada adukan, memastikan hasil permukaan paving padat dan presisi.</li>
+                <li><strong>Abu Batu / Screening:</strong> Campuran agregat halus yang menambah kekuatan serta stabilitas paving.</li>
+                <li><strong>Air:</strong> Digunakan dalam jumlah terukur untuk reaksi kimia hidrasi semen sehingga menghasilkan beton yang kokoh.</li>
+                <li><strong>Pewarna Pigmen (opsional):</strong> Digunakan untuk menghasilkan paving berwarna seperti merah, hitam, atau abu-abu gelap.</li>
+            </ul>
+            <p>Proses produksi dapat dilakukan dengan sistem <strong>press manual</strong> maupun <strong>mesin hidrolik</strong> yang menghasilkan paving block lebih rapat, kuat, dan konsisten.</p>
+        </div>
+    </section>
+
+    <section id="pesan" style="padding:60px 40px; text-align:center;">
+        <h2>Form Pemesanan</h2>
+        <!-- =============== FORM PEMESANAN (DIPISAHKAN) =============== -->
+<form style="max-width:500px; margin:0 auto; text-align:left; background:white; padding:20px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
+            <label>Nama Lengkap</label><br>
+            <input type="text" style="width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ccc;">
+            <label>No. WhatsApp</label><br>
+            <input type="text" style="width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ccc;">
+            <label>Pilih Produk</label><br>
+            <select style="width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ccc;">
+                <option>Paving Bata</option>
+                <option>Paving Hexagon</option>
+                <option>Paving Segi Enam</option>
+                <option>Paving Rumput</option>
+                <option>Paving Ubin</option>
+            </select>
+            <label>Jumlah (m²)</label><br>
+            <input type="number" style="width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ccc;">
+            <button class="btn" style="width:100%; margin-top:15px;">Kirim Pesanan</button>
+        </form>
+    </section>
+
+    <footer id="kontak">
+        <p>Hubungi Kami: 0812-3456-7890 | pavingelegan@example.com</p>
+    </footer>
+</body>
+</html>
